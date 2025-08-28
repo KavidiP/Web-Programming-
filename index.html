@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <title>2D Game : Adventure Girl</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="body" onkeyup="start(event);">
+    
+    <div class="background" id="background">
+        <div class="score" id="score">0</div>
+        <img src="Run (1).png" class="player" id="player" />
+    </div>
+
+    <div class="last" id="last">
+        <div class="gameover">Game Over</div>
+        <div class="endscore">Your score</div>
+        <div class="endscore" id="endScore">0</div>
+        <button class="try" onclick="re();">Try Again</button>
+    </div>
+
+    <div class="firstpg" id="firstpg" >
+        <div class="adventure">Adventure girl</div>
+        <button class="startg"  onclick="first();">Start Game</button>
+    </div>
+
+    <div class="secondpg" id="secondpg">
+        <button class="press">Press enter key to run</button>
+        <button class="press">Press space key to jump</button>
+        <button class="ok" onclick="ok();">OK</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
